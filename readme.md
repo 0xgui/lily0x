@@ -1,41 +1,59 @@
-# lily0x: lily58 pro build
+# lily0x
 
+A custom Lily58 Pro with a QMK keymap for two Pro Micro controllers. Connect the halves with the TRRS cable and plug one USB-C data cable into either half. Each controller stores its physical side so the key positions stay the same when you move the USB cable.
 
-This is my custom lily58 pro build.
+Unplug USB power before connecting or disconnecting TRRS. See the [Lily58 Pro build guide](https://github.com/kata0510/Lily58/blob/master/Pro/Doc/buildguide_en.md) and [QMK split keyboard documentation](https://docs.qmk.fm/features/split_keyboard#handedness-by-eeprom).
 
-![](imgs/key.jpg)
+![The assembled lily0x keyboard](imgs/key.jpg)
 
-With the help of the [original](https://github.com/kata0510/Lily58/blob/master/Pro/Doc/buildguide_en.md) I managed to build this open source keyboard.
+## Keymap
 
-This repo is a fork of qmk_firmware with my custom layout added in the lily58 keymaps.
+The base layer is US QWERTY with a number row. Left Shift is beside `A`, and Left Ctrl is beside `Z`. The two inner keys above the thumbs are `[` and `]`.
 
-## Layouts
+| Left thumbs, outside to center | Right thumbs, center to outside |
+| --- | --- |
+| Alt · Super · `LOWER` · Space | Enter · `RAISE` · Backspace · Right Alt (`FUNC` cap) |
 
-With the raise and lower keys, it's possible to have custom layers.
+Right Alt works as AltGr under US International. The host keyboard layout controls accents and dead keys.
 
-### Layout 0 
+Hold a thumb layer while pressing the keys in the table. Release it to return to QWERTY.
 
-![](imgs/layer0.png)
+| Hold | Physical keys | Output in the same order |
+| --- | --- | --- |
+| `LOWER` | `Tab Q W E R T` and `Y U I O P -` | F1 through F12 |
+| `LOWER` | `A S D F G H J K L ; '` | `! @ # $ % ^ & * ( ) ~` |
+| `LOWER` | `[ ]` | `{ }` |
+| `LOWER` | `N M , . /` | `=`, `_`, `+`, backslash, pipe |
+| `RAISE` | `H J K L` | Left, Down, Up, Right |
+| `RAISE` | `Y U I O P -` | Home, Page Down, Page Up, End, Print Screen, Insert |
+| `RAISE` | `6 7 8 9 0` and backtick | Previous, Play/Pause, Next, Mute, Volume Down, Volume Up |
+| `RAISE` | Backspace, Tab | Delete, Caps Lock |
+| Both | Esc | Enter the USB bootloader |
 
-### Layout 1
+The OLED on the USB half shows the current layer and Caps Lock status. The other OLED shows the Lily58 logo.
 
-![](imgs/lay1.png)
+## Build and flash
 
-### Layout 2
+Install GNU Make, the AVR toolchain (`avr-gcc`, `avr-libc`, and `avr-binutils`), and `avrdude`. From this checkout, set up the QMK CLI with Python 3.11 and build the [0xgui keymap](keyboards/lily58/keymaps/0xgui/keymap.c).
 
-![](imgs/l2.png)
-
-
-## Firmware 
-
-Use the qmk configurator to create the layout. After that compile it and flash the firmware to the pro micro controllers.
-
+```sh
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt 'qmk==1.1.5' 'milc==1.8.0'
+make lily58/rev1:0xgui SKIP_GIT=yes
 ```
-qmk new-keymap
-qmk config user.keyboard=lily58/rev1
-qmk json2c -o keymap.c lily0xgui.json
-qmk compile
-qmk flash
-```
 
-Note: to put the microcontrollers into boot mode, click the reset button twice.
+The build writes `lily58_rev1_0xgui.hex`. The older `lily58_rev1_lily0xgui.hex` is kept for reference.
+
+For the initial installation, flash each controller with its matching target. Unplug USB before moving the cable. Connect USB directly to the half you are flashing. Double-tap that half's physical reset button when the command starts waiting for a serial port.
+
+| Half connected to USB | Command |
+| --- | --- |
+| Left (`QWERT`) | `make lily58/rev1:0xgui:avrdude-split-left SKIP_GIT=yes` |
+| Right (`YUIOP`) | `make lily58/rev1:0xgui:avrdude-split-right SKIP_GIT=yes` |
+
+See [QMK's Caterina flashing instructions](https://docs.qmk.fm/flashing#caterina).
+
+## Test either USB-C port
+
+With TRRS connected, open a text editor. Press `Q`, `P`, `LOWER` + `N`, `RAISE` + `H`, then `X`. The text should read `qpx=`. Move the USB cable to the other half and repeat. This checks keys on both halves, the equals sign on `LOWER`, and the left arrow on `RAISE`. The test passed on Linux with USB-C connected to each half.

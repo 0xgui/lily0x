@@ -1,0 +1,4 @@
+/.build/
+/.venv/
+__pycache__/
+/lily58_rev1_0xgui.hex
