@@ -1,0 +1,4 @@
+--- a/tmk_core/protocol/lufa/lufa.c
++++ b/tmk_core/protocol/lufa/lufa.c
+@@ -504,0 +505 @@
++    (void)ConfigSuccess;

@@ -4,8 +4,6 @@ A custom Lily58 Pro with a QMK keymap for two Pro Micro controllers. Connect the
 
 Unplug USB power before connecting or disconnecting TRRS. See the [Lily58 Pro build guide](https://github.com/kata0510/Lily58/blob/master/Pro/Doc/buildguide_en.md) and [QMK split keyboard documentation](https://docs.qmk.fm/features/split_keyboard#handedness-by-eeprom).
 
-![The assembled lily0x keyboard](imgs/key.jpg)
-
 ## Keymap
 
 ![Physical key positions for the Base, LOWER, and RAISE layers](imgs/keymap.svg)
@@ -40,23 +38,23 @@ The OLED on the USB half shows the current layer and Caps Lock status. The other
 
 ## Build and flash
 
-This checkout contains the Lily58 Rev1 and its AVR QMK build sources. Install GNU Make, the AVR toolchain (`avr-gcc`, `avr-libc`, and `avr-binutils`), and `avrdude`. Set up the QMK CLI with Python 3.11 and build the [0xgui keymap](keyboards/lily58/keymaps/0xgui/keymap.c).
+On Linux, install Python 3.11, GNU Make, GNU tar, curl, patch, the AVR toolchain (`avr-gcc`, `avr-libc`, and `avr-binutils`), and `avrdude`. Then build the [0xgui keymap](keyboards/lily58/keymaps/0xgui/keymap.c).
 
 ```sh
 python3.11 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt 'qmk==1.1.5' 'milc==1.8.0'
-make lily58/rev1:0xgui SKIP_GIT=yes
+python -m pip install -r requirements.txt
+make
 ```
 
-The build writes `lily58_rev1_0xgui.hex`.
+The first build downloads and verifies the pinned QMK and LUFA source archives. It caches the build sources under `.build/` and writes `lily58_rev1_0xgui.hex` at the repository root. Subsequent builds reuse the cache.
 
 For the initial installation, flash each controller with its matching target. Unplug USB before moving the cable. Connect USB directly to the half you are flashing. Double-tap that half's physical reset button when the command starts waiting for a serial port.
 
 | Half connected to USB | Command |
 | --- | --- |
-| Left (`QWERT`) | `make lily58/rev1:0xgui:avrdude-split-left SKIP_GIT=yes` |
-| Right (`YUIOP`) | `make lily58/rev1:0xgui:avrdude-split-right SKIP_GIT=yes` |
+| Left (`QWERT`) | `make flash-left` |
+| Right (`YUIOP`) | `make flash-right` |
 
 See [QMK's Caterina flashing instructions](https://docs.qmk.fm/flashing#caterina).
 

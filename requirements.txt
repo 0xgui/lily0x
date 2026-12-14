@@ -1,11 +1,3 @@
-# Python requirements
-appdirs
-argcomplete
-colorama
-hid
-hjson
-jsonschema>=3
-milc>=1.4.2
-pygments
-pyusb
-qmk-dotty-dict
+qmk==1.1.5
+milc==1.8.0
+qmk-dotty-dict==1.3.0.post1
