@@ -8,13 +8,18 @@ Unplug USB power before connecting or disconnecting TRRS. See the [Lily58 Pro bu
 
 ## Keymap
 
+![Physical key positions for the Base, LOWER, and RAISE layers](imgs/keymap.svg)
+
+Hold `LOWER` for symbols and F1–F12, or `RAISE` for navigation and media. Hold both and press Esc to enter the USB bootloader. The `FUNC` keycap is Right Alt and works as AltGr under US International.
+
+<details>
+<summary>Text key reference</summary>
+
 The base layer is US QWERTY with a number row. Left Shift is beside `A`, and Left Ctrl is beside `Z`. The two inner keys above the thumbs are `[` and `]`.
 
 | Left thumbs, outside to center | Right thumbs, center to outside |
 | --- | --- |
 | Alt · Super · `LOWER` · Space | Enter · `RAISE` · Backspace · Right Alt (`FUNC` cap) |
-
-Right Alt works as AltGr under US International. The host keyboard layout controls accents and dead keys.
 
 Hold a thumb layer while pressing the keys in the table. Release it to return to QWERTY.
 
@@ -28,13 +33,14 @@ Hold a thumb layer while pressing the keys in the table. Release it to return to
 | `RAISE` | `Y U I O P -` | Home, Page Down, Page Up, End, Print Screen, Insert |
 | `RAISE` | `6 7 8 9 0` and backtick | Previous, Play/Pause, Next, Mute, Volume Down, Volume Up |
 | `RAISE` | Backspace, Tab | Delete, Caps Lock |
-| Both | Esc | Enter the USB bootloader |
+
+</details>
 
 The OLED on the USB half shows the current layer and Caps Lock status. The other OLED shows the Lily58 logo.
 
 ## Build and flash
 
-Install GNU Make, the AVR toolchain (`avr-gcc`, `avr-libc`, and `avr-binutils`), and `avrdude`. From this checkout, set up the QMK CLI with Python 3.11 and build the [0xgui keymap](keyboards/lily58/keymaps/0xgui/keymap.c).
+This checkout contains the Lily58 Rev1 and its AVR QMK build sources. Install GNU Make, the AVR toolchain (`avr-gcc`, `avr-libc`, and `avr-binutils`), and `avrdude`. Set up the QMK CLI with Python 3.11 and build the [0xgui keymap](keyboards/lily58/keymaps/0xgui/keymap.c).
 
 ```sh
 python3.11 -m venv .venv
@@ -43,7 +49,7 @@ python -m pip install -r requirements.txt 'qmk==1.1.5' 'milc==1.8.0'
 make lily58/rev1:0xgui SKIP_GIT=yes
 ```
 
-The build writes `lily58_rev1_0xgui.hex`. The older `lily58_rev1_lily0xgui.hex` is kept for reference.
+The build writes `lily58_rev1_0xgui.hex`.
 
 For the initial installation, flash each controller with its matching target. Unplug USB before moving the cable. Connect USB directly to the half you are flashing. Double-tap that half's physical reset button when the command starts waiting for a serial port.
 

@@ -1,0 +1,431 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1104" height="1410" viewBox="0 0 1104 1410" role="img" aria-labelledby="title description">
+  <title id="title">Lily0x keymap</title>
+  <desc id="description">Three diagrams of the Lily58 split keyboard. The base shows the QWERTY layout. LOWER highlights symbols and function keys. RAISE highlights arrows, navigation and media controls. Dim labels retain their base action.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; }
+    .heading { font-size: 30px; font-weight: 700; }
+    .subtitle { font-size: 17px; fill: #49556a; }
+    .key { font-size: 16px; font-weight: 650; text-anchor: middle; }
+    .compact { font-size: 13px; font-weight: 700; text-anchor: middle; }
+    .glyph { font-size: 22px; font-weight: 650; text-anchor: middle; }
+    .position { font-size: 11px; font-weight: 600; text-anchor: middle; }
+  </style>
+  <g id="base">
+  <rect x="1" y="1" width="1102" height="460" rx="18" fill="#f3f6fb" stroke="#cfd8e8"/>
+  <text x="24" y="44" class="heading" fill="#17243a">Base</text>
+  <text x="24" y="69" class="subtitle">US QWERTY</text>
+  <rect x="24" y="114" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="53" y="148" class="key" fill="#17243a">Esc</text>
+  <rect x="88" y="106" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="117" y="140" class="glyph" fill="#17243a">1</text>
+  <rect x="152" y="90" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="181" y="124" class="glyph" fill="#17243a">2</text>
+  <rect x="216" y="82" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="245" y="116" class="glyph" fill="#17243a">3</text>
+  <rect x="280" y="90" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="309" y="124" class="glyph" fill="#17243a">4</text>
+  <rect x="344" y="98" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="373" y="132" class="glyph" fill="#17243a">5</text>
+  <rect x="696" y="98" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="725" y="132" class="glyph" fill="#17243a">6</text>
+  <rect x="760" y="90" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="789" y="124" class="glyph" fill="#17243a">7</text>
+  <rect x="824" y="82" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="853" y="116" class="glyph" fill="#17243a">8</text>
+  <rect x="888" y="90" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="917" y="124" class="glyph" fill="#17243a">9</text>
+  <rect x="952" y="106" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="981" y="140" class="glyph" fill="#17243a">0</text>
+  <rect x="1016" y="114" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="1045" y="148" class="glyph" fill="#17243a">`</text>
+  <rect x="24" y="178" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="53" y="212" class="key" fill="#17243a">Tab</text>
+  <rect x="88" y="170" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="117" y="204" class="glyph" fill="#17243a">Q</text>
+  <rect x="152" y="154" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="181" y="188" class="glyph" fill="#17243a">W</text>
+  <rect x="216" y="146" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="245" y="180" class="glyph" fill="#17243a">E</text>
+  <rect x="280" y="154" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="309" y="188" class="glyph" fill="#17243a">R</text>
+  <rect x="344" y="162" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="373" y="196" class="glyph" fill="#17243a">T</text>
+  <rect x="696" y="162" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="725" y="196" class="glyph" fill="#17243a">Y</text>
+  <rect x="760" y="154" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="789" y="188" class="glyph" fill="#17243a">U</text>
+  <rect x="824" y="146" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="853" y="180" class="glyph" fill="#17243a">I</text>
+  <rect x="888" y="154" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="917" y="188" class="glyph" fill="#17243a">O</text>
+  <rect x="952" y="170" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="981" y="204" class="glyph" fill="#17243a">P</text>
+  <rect x="1016" y="178" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="1045" y="212" class="glyph" fill="#17243a">-</text>
+  <rect x="24" y="242" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="53" y="276" class="key" fill="#17243a">Shift</text>
+  <rect x="88" y="234" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="117" y="268" class="glyph" fill="#17243a">A</text>
+  <rect x="152" y="218" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="181" y="252" class="glyph" fill="#17243a">S</text>
+  <rect x="216" y="210" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="245" y="244" class="glyph" fill="#17243a">D</text>
+  <rect x="280" y="218" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="309" y="252" class="glyph" fill="#17243a">F</text>
+  <rect x="344" y="226" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="373" y="260" class="glyph" fill="#17243a">G</text>
+  <rect x="696" y="226" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="725" y="260" class="glyph" fill="#17243a">H</text>
+  <rect x="760" y="218" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="789" y="252" class="glyph" fill="#17243a">J</text>
+  <rect x="824" y="210" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="853" y="244" class="glyph" fill="#17243a">K</text>
+  <rect x="888" y="218" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="917" y="252" class="glyph" fill="#17243a">L</text>
+  <rect x="952" y="234" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="981" y="268" class="glyph" fill="#17243a">;</text>
+  <rect x="1016" y="242" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="1045" y="276" class="glyph" fill="#17243a">'</text>
+  <rect x="24" y="306" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="53" y="340" class="key" fill="#17243a">Ctrl</text>
+  <rect x="88" y="298" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="117" y="332" class="glyph" fill="#17243a">Z</text>
+  <rect x="152" y="282" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="181" y="316" class="glyph" fill="#17243a">X</text>
+  <rect x="216" y="274" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="245" y="308" class="glyph" fill="#17243a">C</text>
+  <rect x="280" y="282" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="309" y="316" class="glyph" fill="#17243a">V</text>
+  <rect x="344" y="290" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="373" y="324" class="glyph" fill="#17243a">B</text>
+  <rect x="408" y="258" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="437" y="292" class="glyph" fill="#17243a">[</text>
+  <rect x="632" y="258" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="661" y="292" class="glyph" fill="#17243a">]</text>
+  <rect x="696" y="290" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="725" y="324" class="glyph" fill="#17243a">N</text>
+  <rect x="760" y="282" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="789" y="316" class="glyph" fill="#17243a">M</text>
+  <rect x="824" y="274" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="853" y="308" class="glyph" fill="#17243a">,</text>
+  <rect x="888" y="282" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="917" y="316" class="glyph" fill="#17243a">.</text>
+  <rect x="952" y="298" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="981" y="332" class="glyph" fill="#17243a">/</text>
+  <rect x="1016" y="306" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="1045" y="340" class="key" fill="#17243a">Shift</text>
+  <rect x="184" y="346" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="213" y="380" class="key" fill="#17243a">Alt</text>
+  <rect x="248" y="347.6" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="277" y="381.6" class="key" fill="#17243a">Super</text>
+  <rect x="312" y="354" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="341" y="388" class="key" fill="#104e42">LOWER</text>
+  <rect x="408" y="354" width="58" height="90" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="437" y="404" class="key" fill="#17243a">Space</text>
+  <rect x="632" y="354" width="58" height="90" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="661" y="404" class="key" fill="#17243a">Enter</text>
+  <rect x="728" y="354" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="757" y="388" class="key" fill="#61340a">RAISE</text>
+  <rect x="792" y="347.6" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="821" y="381.6" class="compact" fill="#17243a">Backsp</text>
+  <rect x="856" y="347.6" width="58" height="58" rx="9" fill="#fff" stroke="#a8b7cc" stroke-width="1"/>
+  <text x="885" y="381.6" class="compact" fill="#17243a">Right Alt</text>
+  </g>
+  <g id="symbols">
+  <rect x="1" y="471" width="1102" height="460" rx="18" fill="#f3f6fb" stroke="#cfd8e8"/>
+  <text x="24" y="514" class="heading" fill="#104e42">Hold LOWER</text>
+  <text x="24" y="539" class="subtitle">Symbols and F1–F12</text>
+  <rect x="24" y="584" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="53" y="618" class="key" fill="#596980">Esc</text>
+  <rect x="88" y="576" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="117" y="610" class="glyph" fill="#596980">1</text>
+  <rect x="152" y="560" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="181" y="594" class="glyph" fill="#596980">2</text>
+  <rect x="216" y="552" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="245" y="586" class="glyph" fill="#596980">3</text>
+  <rect x="280" y="560" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="309" y="594" class="glyph" fill="#596980">4</text>
+  <rect x="344" y="568" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="373" y="602" class="glyph" fill="#596980">5</text>
+  <rect x="696" y="568" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="725" y="602" class="glyph" fill="#596980">6</text>
+  <rect x="760" y="560" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="789" y="594" class="glyph" fill="#596980">7</text>
+  <rect x="824" y="552" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="853" y="586" class="glyph" fill="#596980">8</text>
+  <rect x="888" y="560" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="917" y="594" class="glyph" fill="#596980">9</text>
+  <rect x="952" y="576" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="981" y="610" class="glyph" fill="#596980">0</text>
+  <rect x="1016" y="584" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="1045" y="618" class="glyph" fill="#596980">`</text>
+  <rect x="24" y="648" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="53" y="675" class="key" fill="#104e42">F1</text>
+  <text x="53" y="699" class="position" fill="#104e42">Tab</text>
+  <rect x="88" y="640" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="117" y="667" class="key" fill="#104e42">F2</text>
+  <text x="117" y="691" class="position" fill="#104e42">Q</text>
+  <rect x="152" y="624" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="181" y="651" class="key" fill="#104e42">F3</text>
+  <text x="181" y="675" class="position" fill="#104e42">W</text>
+  <rect x="216" y="616" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="245" y="643" class="key" fill="#104e42">F4</text>
+  <text x="245" y="667" class="position" fill="#104e42">E</text>
+  <rect x="280" y="624" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="309" y="651" class="key" fill="#104e42">F5</text>
+  <text x="309" y="675" class="position" fill="#104e42">R</text>
+  <rect x="344" y="632" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="373" y="659" class="key" fill="#104e42">F6</text>
+  <text x="373" y="683" class="position" fill="#104e42">T</text>
+  <rect x="696" y="632" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="725" y="659" class="key" fill="#104e42">F7</text>
+  <text x="725" y="683" class="position" fill="#104e42">Y</text>
+  <rect x="760" y="624" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="789" y="651" class="key" fill="#104e42">F8</text>
+  <text x="789" y="675" class="position" fill="#104e42">U</text>
+  <rect x="824" y="616" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="853" y="643" class="key" fill="#104e42">F9</text>
+  <text x="853" y="667" class="position" fill="#104e42">I</text>
+  <rect x="888" y="624" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="917" y="651" class="key" fill="#104e42">F10</text>
+  <text x="917" y="675" class="position" fill="#104e42">O</text>
+  <rect x="952" y="640" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="981" y="667" class="key" fill="#104e42">F11</text>
+  <text x="981" y="691" class="position" fill="#104e42">P</text>
+  <rect x="1016" y="648" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="1045" y="675" class="key" fill="#104e42">F12</text>
+  <text x="1045" y="699" class="position" fill="#104e42">-</text>
+  <rect x="24" y="712" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="53" y="746" class="key" fill="#596980">Shift</text>
+  <rect x="88" y="704" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="117" y="731" class="glyph" fill="#104e42">!</text>
+  <text x="117" y="755" class="position" fill="#104e42">A</text>
+  <rect x="152" y="688" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="181" y="715" class="glyph" fill="#104e42">@</text>
+  <text x="181" y="739" class="position" fill="#104e42">S</text>
+  <rect x="216" y="680" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="245" y="707" class="glyph" fill="#104e42">#</text>
+  <text x="245" y="731" class="position" fill="#104e42">D</text>
+  <rect x="280" y="688" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="309" y="715" class="glyph" fill="#104e42">$</text>
+  <text x="309" y="739" class="position" fill="#104e42">F</text>
+  <rect x="344" y="696" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="373" y="723" class="glyph" fill="#104e42">%</text>
+  <text x="373" y="747" class="position" fill="#104e42">G</text>
+  <rect x="696" y="696" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="725" y="723" class="glyph" fill="#104e42">^</text>
+  <text x="725" y="747" class="position" fill="#104e42">H</text>
+  <rect x="760" y="688" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="789" y="715" class="glyph" fill="#104e42">&amp;</text>
+  <text x="789" y="739" class="position" fill="#104e42">J</text>
+  <rect x="824" y="680" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="853" y="707" class="glyph" fill="#104e42">*</text>
+  <text x="853" y="731" class="position" fill="#104e42">K</text>
+  <rect x="888" y="688" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="917" y="715" class="glyph" fill="#104e42">(</text>
+  <text x="917" y="739" class="position" fill="#104e42">L</text>
+  <rect x="952" y="704" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="981" y="731" class="glyph" fill="#104e42">)</text>
+  <text x="981" y="755" class="position" fill="#104e42">;</text>
+  <rect x="1016" y="712" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="1045" y="739" class="glyph" fill="#104e42">~</text>
+  <text x="1045" y="763" class="position" fill="#104e42">'</text>
+  <rect x="24" y="776" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="53" y="810" class="key" fill="#596980">Ctrl</text>
+  <rect x="88" y="768" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="117" y="802" class="glyph" fill="#596980">Z</text>
+  <rect x="152" y="752" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="181" y="786" class="glyph" fill="#596980">X</text>
+  <rect x="216" y="744" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="245" y="778" class="glyph" fill="#596980">C</text>
+  <rect x="280" y="752" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="309" y="786" class="glyph" fill="#596980">V</text>
+  <rect x="344" y="760" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="373" y="794" class="glyph" fill="#596980">B</text>
+  <rect x="408" y="728" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="437" y="755" class="glyph" fill="#104e42">{</text>
+  <text x="437" y="779" class="position" fill="#104e42">[</text>
+  <rect x="632" y="728" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="661" y="755" class="glyph" fill="#104e42">}</text>
+  <text x="661" y="779" class="position" fill="#104e42">]</text>
+  <rect x="696" y="760" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="725" y="787" class="glyph" fill="#104e42">=</text>
+  <text x="725" y="811" class="position" fill="#104e42">N</text>
+  <rect x="760" y="752" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="789" y="779" class="glyph" fill="#104e42">_</text>
+  <text x="789" y="803" class="position" fill="#104e42">M</text>
+  <rect x="824" y="744" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="853" y="771" class="glyph" fill="#104e42">+</text>
+  <text x="853" y="795" class="position" fill="#104e42">,</text>
+  <rect x="888" y="752" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="917" y="779" class="glyph" fill="#104e42">\</text>
+  <text x="917" y="803" class="position" fill="#104e42">.</text>
+  <rect x="952" y="768" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="981" y="795" class="glyph" fill="#104e42">|</text>
+  <text x="981" y="819" class="position" fill="#104e42">/</text>
+  <rect x="1016" y="776" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="1045" y="810" class="key" fill="#596980">Shift</text>
+  <rect x="184" y="816" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="213" y="850" class="key" fill="#596980">Alt</text>
+  <rect x="248" y="817.6" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="277" y="851.6" class="key" fill="#596980">Super</text>
+  <rect x="312" y="824" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="3"/>
+  <text x="341" y="858" class="key" fill="#104e42">LOWER</text>
+  <rect x="408" y="824" width="58" height="90" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="437" y="874" class="key" fill="#596980">Space</text>
+  <rect x="632" y="824" width="58" height="90" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="661" y="874" class="key" fill="#596980">Enter</text>
+  <rect x="728" y="824" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="757" y="858" class="key" fill="#61340a">RAISE</text>
+  <rect x="792" y="817.6" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="821" y="851.6" class="compact" fill="#596980">Backsp</text>
+  <rect x="856" y="817.6" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="885" y="851.6" class="compact" fill="#596980">Right Alt</text>
+  </g>
+  <g id="nav">
+  <rect x="1" y="941" width="1102" height="460" rx="18" fill="#f3f6fb" stroke="#cfd8e8"/>
+  <text x="24" y="984" class="heading" fill="#61340a">Hold RAISE</text>
+  <text x="24" y="1009" class="subtitle">Navigation and media</text>
+  <rect x="24" y="1054" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="53" y="1088" class="key" fill="#596980">Esc</text>
+  <rect x="88" y="1046" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="117" y="1080" class="glyph" fill="#596980">1</text>
+  <rect x="152" y="1030" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="181" y="1064" class="glyph" fill="#596980">2</text>
+  <rect x="216" y="1022" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="245" y="1056" class="glyph" fill="#596980">3</text>
+  <rect x="280" y="1030" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="309" y="1064" class="glyph" fill="#596980">4</text>
+  <rect x="344" y="1038" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="373" y="1072" class="glyph" fill="#596980">5</text>
+  <rect x="696" y="1038" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="725" y="1065" class="compact" fill="#61340a">Previous</text>
+  <text x="725" y="1089" class="position" fill="#61340a">6</text>
+  <rect x="760" y="1030" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="789" y="1050" class="compact" fill="#61340a">Play /</text>
+  <text x="789" y="1064" class="key" fill="#61340a">Pause</text>
+  <text x="789" y="1081" class="position" fill="#61340a">7</text>
+  <rect x="824" y="1022" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="853" y="1049" class="key" fill="#61340a">Next</text>
+  <text x="853" y="1073" class="position" fill="#61340a">8</text>
+  <rect x="888" y="1030" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="917" y="1057" class="key" fill="#61340a">Mute</text>
+  <text x="917" y="1081" class="position" fill="#61340a">9</text>
+  <rect x="952" y="1046" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="981" y="1066" class="compact" fill="#61340a">Volume</text>
+  <text x="981" y="1080" class="key" fill="#61340a">Down</text>
+  <text x="981" y="1097" class="position" fill="#61340a">0</text>
+  <rect x="1016" y="1054" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="1045" y="1074" class="compact" fill="#61340a">Volume</text>
+  <text x="1045" y="1088" class="key" fill="#61340a">Up</text>
+  <text x="1045" y="1105" class="position" fill="#61340a">`</text>
+  <rect x="24" y="1118" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="53" y="1138" class="key" fill="#61340a">Caps</text>
+  <text x="53" y="1152" class="key" fill="#61340a">Lock</text>
+  <text x="53" y="1169" class="position" fill="#61340a">Tab</text>
+  <rect x="88" y="1110" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="117" y="1144" class="glyph" fill="#596980">Q</text>
+  <rect x="152" y="1094" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="181" y="1128" class="glyph" fill="#596980">W</text>
+  <rect x="216" y="1086" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="245" y="1120" class="glyph" fill="#596980">E</text>
+  <rect x="280" y="1094" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="309" y="1128" class="glyph" fill="#596980">R</text>
+  <rect x="344" y="1102" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="373" y="1136" class="glyph" fill="#596980">T</text>
+  <rect x="696" y="1102" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="725" y="1129" class="key" fill="#61340a">Home</text>
+  <text x="725" y="1153" class="position" fill="#61340a">Y</text>
+  <rect x="760" y="1094" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="789" y="1114" class="key" fill="#61340a">Page</text>
+  <text x="789" y="1128" class="key" fill="#61340a">Down</text>
+  <text x="789" y="1145" class="position" fill="#61340a">U</text>
+  <rect x="824" y="1086" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="853" y="1106" class="key" fill="#61340a">Page</text>
+  <text x="853" y="1120" class="key" fill="#61340a">Up</text>
+  <text x="853" y="1137" class="position" fill="#61340a">I</text>
+  <rect x="888" y="1094" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="917" y="1121" class="key" fill="#61340a">End</text>
+  <text x="917" y="1145" class="position" fill="#61340a">O</text>
+  <rect x="952" y="1110" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="981" y="1130" class="key" fill="#61340a">Print</text>
+  <text x="981" y="1144" class="compact" fill="#61340a">Screen</text>
+  <text x="981" y="1161" class="position" fill="#61340a">P</text>
+  <rect x="1016" y="1118" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="1045" y="1145" class="compact" fill="#61340a">Insert</text>
+  <text x="1045" y="1169" class="position" fill="#61340a">-</text>
+  <rect x="24" y="1182" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="53" y="1216" class="key" fill="#596980">Shift</text>
+  <rect x="88" y="1174" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="117" y="1208" class="glyph" fill="#596980">A</text>
+  <rect x="152" y="1158" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="181" y="1192" class="glyph" fill="#596980">S</text>
+  <rect x="216" y="1150" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="245" y="1184" class="glyph" fill="#596980">D</text>
+  <rect x="280" y="1158" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="309" y="1192" class="glyph" fill="#596980">F</text>
+  <rect x="344" y="1166" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="373" y="1200" class="glyph" fill="#596980">G</text>
+  <rect x="696" y="1166" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="725" y="1193" class="glyph" fill="#61340a">←</text>
+  <text x="725" y="1217" class="position" fill="#61340a">H</text>
+  <rect x="760" y="1158" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="789" y="1185" class="glyph" fill="#61340a">↓</text>
+  <text x="789" y="1209" class="position" fill="#61340a">J</text>
+  <rect x="824" y="1150" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="853" y="1177" class="glyph" fill="#61340a">↑</text>
+  <text x="853" y="1201" class="position" fill="#61340a">K</text>
+  <rect x="888" y="1158" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="917" y="1185" class="glyph" fill="#61340a">→</text>
+  <text x="917" y="1209" class="position" fill="#61340a">L</text>
+  <rect x="952" y="1174" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="981" y="1208" class="glyph" fill="#596980">;</text>
+  <rect x="1016" y="1182" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="1045" y="1216" class="glyph" fill="#596980">'</text>
+  <rect x="24" y="1246" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="53" y="1280" class="key" fill="#596980">Ctrl</text>
+  <rect x="88" y="1238" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="117" y="1272" class="glyph" fill="#596980">Z</text>
+  <rect x="152" y="1222" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="181" y="1256" class="glyph" fill="#596980">X</text>
+  <rect x="216" y="1214" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="245" y="1248" class="glyph" fill="#596980">C</text>
+  <rect x="280" y="1222" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="309" y="1256" class="glyph" fill="#596980">V</text>
+  <rect x="344" y="1230" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="373" y="1264" class="glyph" fill="#596980">B</text>
+  <rect x="408" y="1198" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="437" y="1232" class="glyph" fill="#596980">[</text>
+  <rect x="632" y="1198" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="661" y="1232" class="glyph" fill="#596980">]</text>
+  <rect x="696" y="1230" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="725" y="1264" class="glyph" fill="#596980">N</text>
+  <rect x="760" y="1222" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="789" y="1256" class="glyph" fill="#596980">M</text>
+  <rect x="824" y="1214" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="853" y="1248" class="glyph" fill="#596980">,</text>
+  <rect x="888" y="1222" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="917" y="1256" class="glyph" fill="#596980">.</text>
+  <rect x="952" y="1238" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="981" y="1272" class="glyph" fill="#596980">/</text>
+  <rect x="1016" y="1246" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="1045" y="1280" class="key" fill="#596980">Shift</text>
+  <rect x="184" y="1286" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="213" y="1320" class="key" fill="#596980">Alt</text>
+  <rect x="248" y="1287.6" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="277" y="1321.6" class="key" fill="#596980">Super</text>
+  <rect x="312" y="1294" width="58" height="58" rx="9" fill="#d4f1ea" stroke="#78b6a6" stroke-width="1"/>
+  <text x="341" y="1328" class="key" fill="#104e42">LOWER</text>
+  <rect x="408" y="1294" width="58" height="90" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="437" y="1344" class="key" fill="#596980">Space</text>
+  <rect x="632" y="1294" width="58" height="90" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="661" y="1344" class="key" fill="#596980">Enter</text>
+  <rect x="728" y="1294" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="3"/>
+  <text x="757" y="1328" class="key" fill="#61340a">RAISE</text>
+  <rect x="792" y="1287.6" width="58" height="58" rx="9" fill="#ffecd2" stroke="#d2a261" stroke-width="1"/>
+  <text x="821" y="1314.6" class="compact" fill="#61340a">Delete</text>
+  <text x="821" y="1338.6" class="position" fill="#61340a">Backsp</text>
+  <rect x="856" y="1287.6" width="58" height="58" rx="9" fill="#f3f6fb" stroke="#c4cfdf" stroke-width="1"/>
+  <text x="885" y="1321.6" class="compact" fill="#596980">Right Alt</text>
+  </g>
+</svg>

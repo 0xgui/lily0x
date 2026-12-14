@@ -8,8 +8,4 @@ Keyboard Maintainer: [Naoki Katahira](https://github.com/kata0510/) [Twitter:@F_
 Hardware Supported: Lily58 PCB, ProMicro  
 Hardware Availability: [PCB & Case Data](https://github.com/kata0510/Lily58)
 
-Make example for this keyboard (after setting up your build environment):
-
-    make lily58:default
-
-See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_tools) and the [make instructions](https://docs.qmk.fm/#/getting_started_make_guide) for more information. Brand new to QMK? Start with our [Complete Newbs Guide](https://docs.qmk.fm/#/newbs).
+See the [lily0x build and flash instructions](../../readme.md#build-and-flash) for the Lily58 Rev1 and the `0xgui` keymap.
