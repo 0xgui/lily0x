@@ -4,6 +4,8 @@ A custom Lily58 Pro with a QMK keymap for two Pro Micro controllers. Connect the
 
 Unplug USB power before connecting or disconnecting TRRS. See the [Lily58 Pro build guide](https://github.com/kata0510/Lily58/blob/master/Pro/Doc/buildguide_en.md) and [QMK split keyboard documentation](https://docs.qmk.fm/features/split_keyboard#handedness-by-eeprom).
 
+![The assembled lily0x keyboard](imgs/key.jpg)
+
 ## Keymap
 
 ![Physical key positions for the Base, LOWER, and RAISE layers](imgs/keymap.svg)
